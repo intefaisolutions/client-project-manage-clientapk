@@ -17,7 +17,7 @@ import { useNavigation } from '@react-navigation/native';
 import { RootStackParamList } from '../../navigation/types';
 import { ApiError } from '../../api/types';
 import { authService } from '../../api/auth.service';
-import { COLORS } from '../../constants/colors';
+import { COLORS } from '../../constants/colors'; 
 import { getApkConfig } from '../../constants/config';
 
 const { height: SCREEN_HEIGHT } = Dimensions.get('window');
